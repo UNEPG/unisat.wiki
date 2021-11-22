@@ -13,7 +13,7 @@
 * [EPS - Energy Power System](https://github.com/UNEPG/unisat/wiki/EPS---Energy-Power-System)
 * [OBC - Бортовой компьютер ](https://github.com/UNEPG/unisat/wiki/OBC---On-Board-Computer-RU)
 * [TRX - Transmission Board](https://github.com/UNEPG/unisat/wiki/TRX---Transmission-Board)
-* [SB - STEM Payload Board](https://github.com/UNEPG/unisat/wiki/SB---STEM-Payload-Board)
+* [SB - Сенсорная плата](https://github.com/UNEPG/unisat/wiki/SB---STEM-Payload-Board-RU)
 * [TOP - Top Bpard](https://github.com/UNEPG/unisat/wiki/TOP---Top-Board)
 * [AN - Antenna System](https://github.com/UNEPG/unisat/wiki/AN---Antenna--System)
 * [GS - Ground Station](https://github.com/UNEPG/unisat/wiki/GS---Ground-Station)

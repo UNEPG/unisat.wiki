@@ -8,10 +8,10 @@
 
 * [UniSat Website](https://unisat.kz) 
 
-* [Home](https://github.com/UNEPG/unisat/wiki/)
+* [Главная](https://github.com/UNEPG/unisat/wiki/Home-RU)
 * [Hardware Specifications](https://github.com/UNEPG/unisat/wiki/Hardware-Specifications)
 * [EPS - Energy Power System](https://github.com/UNEPG/unisat/wiki/EPS---Energy-Power-System)
-* [OBC - On Board Computer](https://github.com/UNEPG/unisat/wiki/OBC---On-Board-Computer)
+* [OBC - Бортовой компьютер ](https://github.com/UNEPG/unisat/wiki/OBC---On-Board-Computer-RU)
 * [TRX - Transmission Board](https://github.com/UNEPG/unisat/wiki/TRX---Transmission-Board)
 * [SB - STEM Payload Board](https://github.com/UNEPG/unisat/wiki/SB---STEM-Payload-Board)
 * [TOP - Top Bpard](https://github.com/UNEPG/unisat/wiki/TOP---Top-Board)

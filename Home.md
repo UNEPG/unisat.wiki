@@ -1,6 +1,6 @@
 Welcome to the unisat wiki!
 
-UniSat wiki is also availabe in Kazakh, Russian, Uzbek, and Kyrgyz languages.
+UniSat wiki is also available in Kazakh, Russian, Uzbek, and Kyrgyz languages.
 
 [Official UniSat Website](https://unisat.kz)
 
@@ -11,9 +11,11 @@ UniSat wiki is also availabe in Kazakh, Russian, Uzbek, and Kyrgyz languages.
 
   <h3 align="center">UniSat</h3>
 
-The "UniSat" set and corresponding laboratory equipments, software kit together are a complex STEM-satellite platform designed to teach students the basic principles of developing designing, assembling, testing and operating a spacecraft.
+The "UniSat" set and corresponding laboratory equipment, software kit together are a complex STEM-satellite platform designed to teach students the basic principles of developing designing, assembling, testing, and operating a spacecraft.
 
 The [United Nations Children's Fund (UNICEF)](https://unicef.org) and [Al-Farabi Kazakh National University (KazNU) ](https://kaznu.kz)launch the second stage of an educational project to develop **UniSat** nanosatellites. Girls from 14 to 25 years old can apply for participation at the online training through this [link.](https://cutt.ly/Xn2FF3y)
+
+This year women from Kazakhstan, Uzbekistan, and Kyrgyzstan who are suitable for the project age will participate in the UNEPG program and will eventually take part in the international competition about launching UniSat nano-satellite, held in Almaty, Tashkent, and Bishkek.
 
 **UniSat** is a joint educational programme of UNICEF and Al-Farabi Kazakh National University. Last year, 20 girls developed nanosatellites and launched them into the stratosphere as part of this programme. The launched nanosatellites took pictures of the Earth and collected data on radiation, pressure, gravity, and the composition of light and gas for further analysis by researchers.
 

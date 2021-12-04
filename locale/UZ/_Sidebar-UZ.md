@@ -8,7 +8,7 @@
 
 * [UniSat Website](https://unisat.kz) 
 
-* [Home](https://github.com/UNEPG/unisat/wiki/)
+* [Home](https://github.com/UNEPG/unisat/wiki/Home-UZ)
 * [Hardware Specifications](https://github.com/UNEPG/unisat/wiki/Hardware-Specifications-UZ)
 * [EPS - Energy Power System](https://github.com/UNEPG/unisat/wiki/EPS---Energy-Power-System-UZ)
 * [OBC - On Board Computer](https://github.com/UNEPG/unisat/wiki/OBC---On-Board-Computer-UZ)
